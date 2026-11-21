@@ -22,6 +22,8 @@ A web application to organise the delivery routes of a transport company (driver
 Presentation pages for professionals (digital marketing, tradespeople).
 - Tech: HTML, CSS, Cloudflare Pages / Workers
 
+## Education
+
 ## What I bring
 - Five years of experience as managing partner in a transport company: client relations, team management, organisation
 - Turning a client's needs into a concrete web project
