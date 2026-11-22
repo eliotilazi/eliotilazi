@@ -23,9 +23,10 @@ Presentation pages for professionals (digital marketing, tradespeople).
 - Tech: HTML, CSS, Cloudflare Pages / Workers
 
 ## Education
+- Compulsory schooling, Établissement secondaire de Nyon, 2004 to 2017
 
 ## What I bring
-- Five years of experience as managing partner in a transport company: client relations, team management, organisation
+- Nine years of experience as managing partner in a transport company: client relations, team management, organisation
 - Turning a client's needs into a concrete web project
 - Currently learning: JavaScript, Python, SQL
 
