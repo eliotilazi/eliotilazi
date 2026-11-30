@@ -4,7 +4,7 @@
 
 Based in Nyon, Switzerland. I design and deliver real web projects, from the first idea to the live website, and I keep growing my development skills by building them.
 
-**Languages:** Albanian, French, English
+**Languages:** Albanian (native, Kosovo and standard Albanian), French (native), English (C1)
 
 ## Projects
 
@@ -23,10 +23,13 @@ Presentation pages for professionals (digital marketing, tradespeople).
 - Tech: HTML, CSS, Cloudflare Pages / Workers
 
 ## Education
+- BSc (Honours) in Computing and IT, The Open University (distance learning), 2022 to 2025
+- Albanian School in Switzerland, Albanian language and culture, 2010 to 2014
 - Compulsory schooling, Établissement secondaire de Nyon, 2004 to 2017
 
 ## What I bring
-- Nine years of experience as managing partner in a transport company: client relations, team management, organisation
+- More than nine years (2017 to 2026) as managing partner in a transport company: client relations, team management, organisation
+- Trilingual work in Albanian, French and English: contracts, business emails and official documents
 - Turning a client's needs into a concrete web project
 - Currently learning: JavaScript, Python, SQL
 
