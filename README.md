@@ -23,7 +23,7 @@ Presentation pages for professionals (digital marketing, tradespeople).
 - Tech: HTML, CSS, Cloudflare Pages / Workers
 
 ## Education
-- BSc (Honours) in Computing and IT, The Open University (distance learning), 2022 to 2025
+- BSc (Honours) in Computing and IT, The Open University (distance learning), 2023 to 2026
 - Albanian School in Switzerland, Albanian language and culture, 2010 to 2014
 - Compulsory schooling, Établissement secondaire de Nyon, 2004 to 2017
 
