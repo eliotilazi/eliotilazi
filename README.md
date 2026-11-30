@@ -6,6 +6,8 @@ Based in Nyon, Switzerland. I design and deliver real web projects, from the fir
 
 **Languages:** Albanian (native, Kosovo and standard Albanian), French (native), English (C1)
 
+**Skills:** HTML, CSS, JavaScript, TypeScript, React, Node.js, REST APIs, Python, SQL and PostgreSQL, Linux command line, Docker, Git and GitHub Actions, automated and manual testing
+
 ## Projects
 
 ### 3D custom furniture configurator
@@ -31,7 +33,6 @@ Presentation pages for professionals (digital marketing, tradespeople).
 - More than nine years (2017 to 2026) as managing partner in a transport company: client relations, team management, organisation
 - Trilingual work in Albanian, French and English: contracts, business emails and official documents
 - Turning a client's needs into a concrete web project
-- Currently learning: JavaScript, Python, SQL
-
+- Testing, REST APIs and deployment: automated and manual tests, Node.js and TypeScript back ends, Docker, Linux
 ## Contact
 Available for remote work.
