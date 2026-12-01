@@ -6,7 +6,7 @@
 
 Based in Nyon, Switzerland. I grew up with Albanian at home, French at school and English every day. I design, build, test and deploy web applications, APIs and databases, and I finished a BSc in Computing and IT at The Open University. I also have about ten years of translation between Albanian, French and English behind me.
 
-**Languages:** Albanian (native), French (native), English (C1)
+**Languages:** Albanian (native), French (native), English (C2)
 
 ## Projects
 - **Online coffee shop** (React, Vite): catalogue, cart, checkout with Swiss VAT, automated tests, automatic deployment
